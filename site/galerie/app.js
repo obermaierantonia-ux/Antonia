@@ -92,7 +92,7 @@
     raster.innerHTML = "";
 
     $("status").textContent = sichtbar.length
-      ? `${sichtbar.length} Bild${sichtbar.length === 1 ? "" : "er"}`
+      ? `${sichtbar.length} Bild${sichtbar.length === 1 ? "" : "er"} · Ein Klick auf ein Bild öffnet es groß mit Download-Knopf`
       : "In diesem Ordner sind noch keine Bilder.";
 
     sichtbar.forEach((b, i) => {

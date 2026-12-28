@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Meine Fotogalerie</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="kopf">
+    <h1><a href="../" class="zurueck">← Meine Fotografie</a></h1>
+    <span id="titel" class="titel"></span>
+  </header>
+
+  <main>
+    <section id="login" class="karte">
+      <h2>Willkommen</h2>
+      <p>Gib deinen Zugangscode ein, um deine Bilder zu sehen.</p>
+      <form id="loginForm" class="login-form">
+        <input id="code" type="text" placeholder="Zugangscode" autocomplete="off" autocapitalize="characters" required>
+        <button type="submit" class="knopf">Öffnen</button>
+      </form>
+      <p id="fehler" class="fehler" hidden>Dieser Code ist leider nicht bekannt. Bitte prüfe die Schreibweise.</p>
+    </section>
+
+    <section id="galerie" hidden>
+      <div class="leiste">
+        <nav id="ordner" class="ordner" aria-label="Ordner"></nav>
+        <div class="aktionen">
+          <button id="zipOrdner" class="knopf sekundaer">Ordner als ZIP laden</button>
+          <button id="zipAlle" class="knopf">Alle als ZIP laden</button>
+          <button id="abmelden" class="knopf sekundaer">Abmelden</button>
+        </div>
+      </div>
+      <p id="status" class="status"></p>
+      <div id="raster" class="raster"></div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="lbZu" class="lb-knopf lb-zu" aria-label="Schließen">×</button>
+    <button id="lbZurueck" class="lb-knopf lb-links" aria-label="Vorheriges Bild">‹</button>
+    <img id="lbBild" alt="">
+    <button id="lbWeiter" class="lb-knopf lb-rechts" aria-label="Nächstes Bild">›</button>
+    <a id="lbDownload" class="lb-download" download>Bild herunterladen</a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
